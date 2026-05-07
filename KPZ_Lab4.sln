@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChainOfResponsibility", "ChainOfResponsibility\ChainOfResponsibility.csproj", "{535249E6-EF02-43E6-BCCE-1BC310A71A68}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mediator", "Mediator\Mediator.csproj", "{8A0A0B2B-3E02-4A04-8970-871C42362351}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Memento", "Memento\Memento.csproj", "{15ADA3FE-ACA0-472B-93E2-737DAAFA26DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{535249E6-EF02-43E6-BCCE-1BC310A71A68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{535249E6-EF02-43E6-BCCE-1BC310A71A68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{535249E6-EF02-43E6-BCCE-1BC310A71A68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{535249E6-EF02-43E6-BCCE-1BC310A71A68}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A0A0B2B-3E02-4A04-8970-871C42362351}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A0A0B2B-3E02-4A04-8970-871C42362351}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A0A0B2B-3E02-4A04-8970-871C42362351}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A0A0B2B-3E02-4A04-8970-871C42362351}.Release|Any CPU.Build.0 = Release|Any CPU
+		{15ADA3FE-ACA0-472B-93E2-737DAAFA26DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15ADA3FE-ACA0-472B-93E2-737DAAFA26DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15ADA3FE-ACA0-472B-93E2-737DAAFA26DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15ADA3FE-ACA0-472B-93E2-737DAAFA26DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
